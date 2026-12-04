@@ -42,7 +42,7 @@ Ask only these; everything else has a working default.
 
 1. **Local models.** Which model ids does the local server serve, and at which URL? Default:
    none needed. Without a local server, skip `--local` and `--local-model`; the default local
-   model id `qwen3.8-flash-next-coder-iq1_m` then answers with an error when picked.
+   model id `qwen4-35b-a3b-ud-iq4_xs` then answers with an error when picked.
 2. **Gemini.** Do they want Gemini models through their Antigravity login? Default: yes when
    `agy` is installed (step 1), and nothing to configure. No: add `--no-google`.
 3. **Port.** Default `8787`. Change it only when step 1 shows the port taken by something else.
@@ -68,7 +68,7 @@ Expected output, then the command ends after 3 seconds:
 
 ```text
 router: Google OAuth client from /home/you/.local/bin/agy (3 client ids, 3 secrets); User-Agent antigravity/cli/1.5.16 (…)
-router: 127.0.0.1:8787; gemini-4-neon-high -> google, gemini-4-neon-low -> google, gemini-4-neon-medium -> google, gemini-4-neon-xhigh -> google, qwen3.8-flash-next-coder-iq1_m -> local; rest -> api.anthropic.com
+router: 127.0.0.1:8787; gemini-4-neon-high -> google, gemini-4-neon-low -> google, gemini-4-neon-medium -> google, gemini-4-neon-xhigh -> google, qwen4-35b-a3b-ud-iq4_xs -> local; rest -> api.anthropic.com
 ```
 
 Without `agy` the first line reads `router: Google models are not served: …` and the table has
@@ -202,7 +202,7 @@ Each client id pairs with one of the secrets; Google accepts only the right pair
 |---|---|
 | `--port <PORT>` | Port on 127.0.0.1; default 8787; 0 picks a free one. |
 | `--local <URL>` | Base URL of the local model server; default `http://127.0.0.1:8080`. |
-| `--local-model <NAME>` | Model served locally; repeatable. Default `qwen3.8-flash-next-coder-iq1_m`. |
+| `--local-model <NAME>` | Model served locally; repeatable. Default `qwen4-35b-a3b-ud-iq4_xs`. |
 | `--usage-log <PATH>` | Usage log file; default `$XDG_STATE_HOME/claude-mr/usage.jsonl`. |
 | `-v`, `--verbose` | Print diagnostic lines: why Google models are not served or cannot answer, where the Google client values came from, streams the client closed early. |
 | `--google-model <NAME>` | Model served by Google; repeatable. Default the four `gemini-4-neon-*` levels (`low`, `medium`, `high`, `xhigh`). |
