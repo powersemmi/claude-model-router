@@ -25,7 +25,7 @@ use claude_model_router::{serve, set_verbose, verbose};
 use hyper::Uri;
 use tokio::net::TcpListener;
 
-const DEFAULT_MODEL: &str = "qwen3.8-flash-next-coder-iq1_m";
+const DEFAULT_MODEL: &str = "qwen4-35b-a3b-ud-iq4_xs";
 const GOOGLE_MODELS: [&str; 4] = [
     "gemini-4-neon-low",
     "gemini-4-neon-medium",
